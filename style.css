@@ -1,0 +1,77 @@
+.three {
+    background-color: slateblue;
+    border: 2px solid red;
+    border-radius: 50px;
+    margin: auto;
+    text-align: center;
+}
+
+.one {
+    color: red;
+}
+
+.two {
+    color: green;
+}
+.four {
+    color: black;
+text-align: center;
+    background-color: yellow;
+}
+.box1 {
+    margin: auto;
+    width: 1300px;
+    
+}
+img{
+    width: 600px;
+    height: 400px;
+}
+.five {
+    background-color: yellow;
+    text-align: center;
+}
+iframe {
+    margin: auto;
+    width: 2000px;
+    height: 800px;
+}
+.box2 {
+    height: 50px;
+    width: 1500px;
+}
+.six {
+    width: 500px;
+    background-color: slateblue;
+cursor: pointer;
+}
+.six:hover {
+    background-color: darkslateblue;
+}
+.seven {
+    background-color: yellow;
+}
+.black {
+    background-color: black;
+    color: white;
+text-align: center;
+}
+.red {
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+.green {
+    background-color: green;
+    color: white;
+    text-align: center;
+}
+.blue {
+    background-color: blue;
+    color: white;
+    width: 1000px;
+    text-align: center;
+}
+table {
+    margin: auto;
+}
